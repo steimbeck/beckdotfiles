@@ -1,0 +1,60 @@
+/* Rosé Pine Moon – Rofi Theme (Rofi 2.0 compatible) */
+
+* {
+    font: "JetBrainsMono Nerd Font 12";
+    background-color: #232136;
+    text-color: #e0def4;
+    border-color: #9ccfd8;
+}
+
+window {
+    width: 40em;
+    border: 2;
+    border-color: #9ccfd8;
+    border-radius: 12;
+    padding: 20;
+    background-color: #232136;
+}
+
+mainbox {
+    spacing: 15;
+    padding: 10;
+    background-color: transparent;
+}
+
+inputbar {
+    background-color: #2a273f;
+    padding: 10;
+    border-radius: 10;
+    border: 1;
+    border-color: #9ccfd8;
+}
+
+entry {
+    background-color: transparent;
+    text-color: #e0def4;
+}
+
+listview {
+    spacing: 8;
+    padding: 10 0 0 0;
+    background-color: transparent;
+}
+
+element {
+    padding: 10;
+    border-radius: 8;
+    background-color: transparent;
+    text-color: #e0def4;
+}
+
+element selected {
+    background-color: #9ccfd8;
+    text-color: #232136;
+    border-radius: 8;
+}
+
+element-text {
+    background-color: transparent;
+}
+

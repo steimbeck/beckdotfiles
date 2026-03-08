@@ -1,0 +1,60 @@
+/* Catppuccin Mocha – Rofi Theme (compatible Rofi 2.0) */
+
+* {
+    font: "JetBrainsMono Nerd Font 12";
+    background-color: #1e1e2e;
+    text-color: #cdd6f4;
+    border-color: #89b4fa;
+}
+
+window {
+    width: 40em;
+    border: 2;
+    border-color: #89b4fa;
+    border-radius: 12;
+    padding: 20;
+    background-color: #1e1e2e;
+}
+
+mainbox {
+    spacing: 15;
+    padding: 10;
+    background-color: transparent;
+}
+
+inputbar {
+    background-color: #181825;
+    padding: 10;
+    border-radius: 10;
+    border: 1;
+    border-color: #89b4fa;
+}
+
+entry {
+    background-color: transparent;
+    text-color: #cdd6f4;
+}
+
+listview {
+    spacing: 8;
+    padding: 10 0 0 0;
+    background-color: transparent;
+}
+
+element {
+    padding: 10;
+    border-radius: 8;
+    background-color: transparent;
+    text-color: #cdd6f4;
+}
+
+element selected {
+    background-color: #89b4fa;
+    text-color: #1e1e2e;
+    border-radius: 8;
+}
+
+element-text {
+    background-color: transparent;
+}
+

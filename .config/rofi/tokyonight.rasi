@@ -1,0 +1,65 @@
+/* Tokyo Night – Full Modern Theme (Rofi 2.0 compatible) */
+
+* {
+    font: "JetBrainsMono Nerd Font 12";
+    background-color: #1a1b26;
+    text-color: #c0caf5;
+    border-color: #7aa2f7;
+}
+
+window {
+    width: 40em;
+    border: 2;
+    border-color: #7aa2f7;
+    border-radius: 12;
+    padding: 20;
+    background-color: #1a1b26;
+}
+
+mainbox {
+    spacing: 15;
+    padding: 10;
+    background-color: transparent;
+}
+
+inputbar {
+    background-color: #1f2335;
+    border-radius: 10;
+    padding: 10;
+    border: 1;
+    border-color: #7aa2f7;
+}
+
+entry {
+    background-color: transparent;
+    text-color: #c0caf5;
+}
+
+listview {
+    spacing: 8;
+    padding: 10 0 0 0;
+    background-color: transparent;
+}
+
+element {
+    padding: 10;
+    border-radius: 8;
+    background-color: transparent;
+    text-color: #c0caf5;
+}
+
+element selected {
+    background-color: #7aa2f7;
+    text-color: #1a1b26;
+    border-radius: 8;
+}
+
+element-text {
+    background-color: transparent;
+}
+
+element-icon {
+    size: 24px;
+    background-color: transparent;
+}
+

@@ -1,0 +1,33 @@
+configuration {
+    show-icons: true;
+    font: "JetBrainsMono Nerd Font 13";
+}
+
+* {
+    background-color: #1a1b26;
+    foreground: #c0caf5;
+}
+
+window {
+    width: 300px;
+    border: 2px;
+    border-color: #7aa2f7;
+    border-radius: 10px;
+    padding: 15px;
+}
+
+
+listview {
+    background-color: transparent;
+}
+
+element {
+    padding: 8px;
+    border-radius: 6px;
+}
+
+element selected {
+    background-color: #7aa2f7;
+    foreground: #1a1b26;
+}
+

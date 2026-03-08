@@ -1,0 +1,1 @@
+.config/rofi/audio-output.sh

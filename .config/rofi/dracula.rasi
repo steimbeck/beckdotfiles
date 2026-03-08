@@ -1,0 +1,60 @@
+/* Dracula – Rofi Theme (Rofi 2.0 compatible) */
+
+* {
+    font: "JetBrainsMono Nerd Font 12";
+    background-color: #282a36;
+    text-color: #f8f8f2;
+    border-color: #bd93f9;
+}
+
+window {
+    width: 40em;
+    border: 2;
+    border-color: #bd93f9;
+    border-radius: 12;
+    padding: 20;
+    background-color: #282a36;
+}
+
+mainbox {
+    spacing: 15;
+    padding: 10;
+    background-color: transparent;
+}
+
+inputbar {
+    background-color: #44475a;
+    padding: 10;
+    border-radius: 10;
+    border: 1;
+    border-color: #bd93f9;
+}
+
+entry {
+    background-color: transparent;
+    text-color: #f8f8f2;
+}
+
+listview {
+    spacing: 8;
+    padding: 10 0 0 0;
+    background-color: transparent;
+}
+
+element {
+    padding: 10;
+    border-radius: 8;
+    background-color: transparent;
+    text-color: #f8f8f2;
+}
+
+element selected {
+    background-color: #bd93f9;
+    text-color: #282a36;
+    border-radius: 8;
+}
+
+element-text {
+    background-color: transparent;
+}
+

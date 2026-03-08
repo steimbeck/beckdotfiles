@@ -1,0 +1,48 @@
+/* Dracula Waybar */
+* {
+    font-family: "JetBrainsMono Nerd Font", monospace;
+    font-size: 13px;
+}
+window#waybar {
+    background: rgba(40, 42, 54, 0.85);
+    border-bottom: 2px solid rgba(255, 121, 198, 0.6);
+}
+#clock, #network, #cpu, #memory, #battery,
+#custom-audio-control, #custom-bluetooth,
+#custom-power, #custom-vpn, #custom-theme-switcher {
+    padding: 6px 14px;
+    margin: 0 4px;
+    background: rgba(68, 71, 90, 0.85);
+    border-radius: 10px;
+    font-weight: bold;
+    color: #f8f8f2;
+}
+#clock { color: #ff79c6; }
+#cpu { color: #f1fa8c; }
+#memory { color: #50fa7b; }
+#battery { color: #ff5555; }
+#network { color: #8be9fd; }
+#custom-audio-control { color: #bd93f9; }
+#custom-bluetooth { color: #8be9fd; }
+#custom-power { color: #ff5555; }
+#custom-vpn { color: #50fa7b; }
+#custom-theme-switcher { color: #f1fa8c; }
+#workspaces button {
+    padding: 6px 12px;
+    margin: 0 4px;
+    background: rgba(68, 71, 90, 0.55);
+    border-radius: 10px;
+    color: #6272a4;
+}
+#workspaces button.active {
+    background: #ff79c6;
+    color: #282a36;
+}
+#hyprland-window {
+    padding: 0 14px;
+    font-weight: bold;
+    color: #f8f8f2;
+    background: rgba(68, 71, 90, 0.55);
+    border-radius: 10px;
+    margin: 0 10px;
+}

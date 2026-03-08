@@ -1,0 +1,48 @@
+/* Catppuccin Waybar */
+* {
+    font-family: "JetBrainsMono Nerd Font", monospace;
+    font-size: 13px;
+}
+window#waybar {
+    background: rgba(30, 30, 46, 0.85);
+    border-bottom: 2px solid rgba(203, 166, 247, 0.6);
+}
+#clock, #network, #cpu, #memory, #battery,
+#custom-audio-control, #custom-bluetooth,
+#custom-power, #custom-vpn, #custom-theme-switcher {
+    padding: 6px 14px;
+    margin: 0 4px;
+    background: rgba(49, 50, 68, 0.85);
+    border-radius: 10px;
+    font-weight: bold;
+    color: #cdd6f4;
+}
+#clock { color: #f5c2e7; }
+#cpu { color: #f9e2af; }
+#memory { color: #a6e3a1; }
+#battery { color: #f38ba8; }
+#network { color: #89b4fa; }
+#custom-audio-control { color: #cba6f7; }
+#custom-bluetooth { color: #89dceb; }
+#custom-power { color: #f38ba8; }
+#custom-vpn { color: #a6e3a1; }
+#custom-theme-switcher { color: #f9e2af; }
+#workspaces button {
+    padding: 6px 12px;
+    margin: 0 4px;
+    background: rgba(49, 50, 68, 0.55);
+    border-radius: 10px;
+    color: #6c7086;
+}
+#workspaces button.active {
+    background: #cba6f7;
+    color: #1e1e2e;
+}
+#hyprland-window {
+    padding: 0 14px;
+    font-weight: bold;
+    color: #cdd6f4;
+    background: rgba(49, 50, 68, 0.55);
+    border-radius: 10px;
+    margin: 0 10px;
+}

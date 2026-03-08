@@ -1,0 +1,47 @@
+/* Tokyo Night Waybar */
+* {
+    font-family: "JetBrainsMono Nerd Font", monospace;
+    font-size: 13px;
+}
+window#waybar {
+    background: rgba(26, 27, 38, 0.35);
+    border-bottom: 2px solid rgba(122, 162, 247, 0.4);
+}
+#clock, #network, #cpu, #memory, #battery,
+#custom-audio-control, #custom-bluetooth,
+#custom-power, #custom-vpn, #custom-theme-switcher {
+    padding: 6px 14px;
+    margin: 0 4px;
+    background: rgba(31, 35, 53, 0.65);
+    border-radius: 10px;
+    font-weight: bold;
+    color: #c0caf5;
+}
+#clock { color: #7dcfff; }
+#cpu { color: #e0af68; }
+#memory { color: #9ece6a; }
+#battery { color: #f7768e; }
+#network { color: #7aa2f7; }
+#custom-audio-control { color: #bb9af7; }
+#custom-bluetooth { color: #7dcfff; }
+#custom-power { color: #f7768e; }
+#custom-vpn { color: #9ece6a; }
+#workspaces button {
+    padding: 6px 12px;
+    margin: 0 4px;
+    background: rgba(31, 35, 53, 0.55);
+    border-radius: 10px;
+    color: #565f89;
+}
+#workspaces button.active {
+    background: #7aa2f7;
+    color: #1a1b26;
+}
+#hyprland-window {
+    padding: 0 14px;
+    font-weight: bold;
+    color: #c0caf5;
+    background: rgba(31, 35, 53, 0.55);
+    border-radius: 10px;
+    margin: 0 10px;
+}

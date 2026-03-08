@@ -1,0 +1,48 @@
+/* Rose Pine Waybar */
+* {
+    font-family: "JetBrainsMono Nerd Font", monospace;
+    font-size: 13px;
+}
+window#waybar {
+    background: rgba(25, 23, 36, 0.85);
+    border-bottom: 2px solid rgba(235, 188, 186, 0.6);
+}
+#clock, #network, #cpu, #memory, #battery,
+#custom-audio-control, #custom-bluetooth,
+#custom-power, #custom-vpn, #custom-theme-switcher {
+    padding: 6px 14px;
+    margin: 0 4px;
+    background: rgba(38, 35, 58, 0.85);
+    border-radius: 10px;
+    font-weight: bold;
+    color: #e0def4;
+}
+#clock { color: #ebbcba; }
+#cpu { color: #f6c177; }
+#memory { color: #9ccfd8; }
+#battery { color: #eb6f92; }
+#network { color: #31748f; }
+#custom-audio-control { color: #c4a7e7; }
+#custom-bluetooth { color: #9ccfd8; }
+#custom-power { color: #eb6f92; }
+#custom-vpn { color: #9ccfd8; }
+#custom-theme-switcher { color: #f6c177; }
+#workspaces button {
+    padding: 6px 12px;
+    margin: 0 4px;
+    background: rgba(38, 35, 58, 0.55);
+    border-radius: 10px;
+    color: #6e6a86;
+}
+#workspaces button.active {
+    background: #eb6f92;
+    color: #191724;
+}
+#hyprland-window {
+    padding: 0 14px;
+    font-weight: bold;
+    color: #e0def4;
+    background: rgba(38, 35, 58, 0.55);
+    border-radius: 10px;
+    margin: 0 10px;
+}

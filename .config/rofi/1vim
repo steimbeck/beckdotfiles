@@ -1,0 +1,4 @@
++ theme=/home/amin/.config/rofi/tokyonight.rasi
++ theme=/home/amin/.config/rofi/tokyonight.rasi
++ rofi -show drun -theme /home/amin/.config/rofi/tokyonight.rasi -show-icons -icon-theme Papirus-Dark -display-drun '  Apps' -drun-display-format '{name}' -no-cache
++ rofi -show drun -theme /home/amin/.config/rofi/tokyonight.rasi -show-icons -icon-theme Papirus-Dark -display-drun '  Apps' -drun-display-format '{name}' -no-cache

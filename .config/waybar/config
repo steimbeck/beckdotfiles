@@ -1,0 +1,85 @@
+{
+  "layer": "top",
+  "position": "top",
+  "height": 38,
+  "modules-left": [
+    "hyprland/workspaces"
+  ],
+  "modules-center": [
+    "hyprland/window"
+  ],
+  "modules-right": [
+    "cpu",
+    "memory",
+    "battery",
+    "network",
+    "custom/theme-switcher",
+    "custom/bluetooth",
+    "custom/vpn",
+    "custom/audio-control",
+    "custom/power",
+    "clock"
+  ],
+  "hyprland/workspaces": {
+    "disable-scroll": true,
+    "all-outputs": true
+  },
+  "hyprland/window": {
+    "format": "{}",
+    "max-length": 50,
+    "separate-outputs": true
+  },
+  "clock": {
+    "format": " {:%H:%M}",
+    "format-alt": " {:%A %d %B %Y}",
+    "on-click": "mode"
+  },
+  "cpu": {
+     "format": "  {usage}%",
+    "interval": 2,
+    "on-click": "kitty htop"
+  },
+  "memory": {
+    "format": "  {used:0.1f}G",
+    "interval": 5,
+    "on-click": "kitty htop"
+  },
+    "battery": {
+    "format": "  {capacity}%",
+    "format-charging": "  {capacity}%",
+    "format-plugged": "  {capacity}%",
+    "format-full": "  {capacity}%"
+  },
+   "network": {
+    "format-wifi": "  {signalStrength}%",
+    "format-ethernet": "  ",
+    "format-disconnected":  "  Offline"
+  },
+  "custom/bluetooth": {
+    "format": " BT",
+    "on-click": "/home/amin/.config/rofi/bluetooth.sh",
+    "tooltip": false
+  },
+  "custom/vpn": {
+    "exec": "/home/amin/.config/waybar/scripts/vpn-status.sh",
+    "return-type": "json",
+    "interval": 5,
+    "on-click": "/home/amin/.config/rofi/expressvpn-country.sh",
+    "tooltip": false
+  },
+  "custom/audio-control": {
+    "format": "  Audio",
+    "on-click": "/home/amin/.config/rofi/audio-control.sh",
+    "tooltip": false
+  },
+  "custom/power": {
+    "format": "⏻ ",
+    "on-click": "/home/amin/.config/rofi/powermenu.sh",
+    "tooltip": false
+  },
+  "custom/theme-switcher": {
+    "format": "Theme",
+    "on-click": "/home/amin/.config/rofi/theme-switcher.sh",
+    "tooltip": false
+  }
+}
